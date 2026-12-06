@@ -1,0 +1,5 @@
+downloaded defence-exports.csv
+downloaded defence-spending-1987-2027.csv
+Saved data/defence_macro_real.csv (40, 6)
+Saved data/firm_panel.csv (805, 19)
+Saved data/inspections.json 236 records

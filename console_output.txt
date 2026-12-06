@@ -1,0 +1,236 @@
+
+------------------------------------------------------------------------
+1. DATA EXPLORATION
+------------------------------------------------------------------------
+Firm panel shape: (805, 19) | firms: 160 | years: ['2021-22', '2022-23', '2023-24', '2024-25', '2025-26']
+{dtype('float64'): 9, <StringDtype(storage='python', na_value=nan)>: 7, dtype('int64'): 3}
+                          count   mean     std   min    25%    50%    75%      max
+installed_capacity_cr     805.0  154.1   291.1   8.0   23.5   35.8  128.9   2295.4
+output_cr                 805.0  113.2   305.7   4.3   15.0   23.5   82.6   6079.0
+local_value_addition_pct  757.0   51.8    12.6  27.5   42.7   50.2   59.1     95.0
+import_content_pct        805.0   48.1    12.8   3.1   40.7   49.6   57.3     73.7
+rnd_spend_pct             757.0    2.0     1.4   0.1    1.0    1.7    2.6     12.0
+employees                 805.0  719.1  1452.1  25.0  102.0  166.0  493.0  13191.0
+govt_orders_cr            805.0   56.8   118.9   1.4    8.0   13.1   41.2   1108.7
+exports_cr                805.0   12.8    37.1   0.0    1.0    2.7    8.6    584.8
+delivery_delay_days       757.0   89.3    31.1   0.0   68.0   89.0  109.0    189.0
+incentive_paid_cr         805.0    0.4     1.6   0.0    0.0    0.0    0.0     24.1
+
+Missing values:
+ local_value_addition_pct    48
+rnd_spend_pct               48
+delivery_delay_days         48
+dtype: int64
+Exact duplicate rows: 5
+Skewness:
+ installed_capacity_cr        3.88
+output_cr                   11.15
+local_value_addition_pct     0.64
+import_content_pct          -0.63
+rnd_spend_pct                1.58
+employees                    4.27
+govt_orders_cr               4.51
+exports_cr                   8.07
+delivery_delay_days          0.10
+incentive_paid_cr            8.23
+dtype: float64
+
+State labels as typed: 20 distinct
+Inspection JSON flattened: ['firm_id', 'inspection.fiscal_year', 'inspection.authority', 'inspection.findings', 'inspection.severity']
+
+------------------------------------------------------------------------
+2. VERACITY AUDIT
+------------------------------------------------------------------------
+Rows with output > installed capacity (impossible): 6
+Rows where local value addition + import content is off 100% by > 6 points: 2
+Incentive paid to firms not in the scheme: 0
+Fiscal-year labels: ['2021-22', '2022-23', '2023-24', '2024-25', '2025-26']
+Licence year after the panel year: 0
+
+------------------------------------------------------------------------
+3. CLEANING + INTEGRATION (state names, inspections JSON, real macro data)
+------------------------------------------------------------------------
+Duplicates removed -> 800 rows; state labels 20 -> 10
+firm_id fiscal_year   state  inspections  major_findings  defence_capital_outlay_cr
+   F001     2021-22 Haryana          1.0             0.0                   137987.0
+   F001     2022-23 Haryana          1.0             0.0                   142940.0
+   F001     2023-24 Haryana          1.0             0.0                   154256.0
+   F001     2024-25 Haryana          1.0             0.0                   159768.0
+   F001     2025-26 Haryana          1.0             0.0                   218085.0
+   F002     2021-22  Punjab          0.0             0.0                   137987.0
+
+------------------------------------------------------------------------
+4. OUTLIERS: output typed ten times too large
+------------------------------------------------------------------------
+Z-score |z| > 3: 6 rows; Tukey fences [0.28, 1.02]: 8 rows
+firm_id fiscal_year  installed_capacity_cr  output_cr
+   F098     2021-22                  432.1     2679.5
+   F106     2023-24                   20.2      182.7
+   F116     2023-24                   21.0      151.3
+   F137     2022-23                  782.1     6079.0
+   F145     2024-25                  151.4      899.4
+   F153     2021-22                   34.5      239.3
+After the fix, max utilisation = 0.98
+
+------------------------------------------------------------------------
+5. MISSING VALUES: comparing imputers on hidden local-value-addition values
+------------------------------------------------------------------------
+Mean        MAE = 11.13 points (75 hidden values)
+Median      MAE = 10.89 points (75 hidden values)
+k-NN (k=5)  MAE = 10.29 points (75 hidden values)
+Regression  MAE = 9.15 points (75 hidden values)
+
+------------------------------------------------------------------------
+6. NOISE SMOOTHING BY BINNING (delivery delay, 5 equal-width bins)
+------------------------------------------------------------------------
+firm_id fiscal_year  delivery_delay_days           bin  smoothed
+   F001     2021-22                109.0 (75.6, 113.4]      93.5
+   F001     2022-23                 88.0 (75.6, 113.4]      93.5
+   F001     2023-24                 73.0  (37.8, 75.6]      59.9
+   F001     2024-25                 85.0 (75.6, 113.4]      93.5
+   F001     2025-26                111.0 (75.6, 113.4]      93.5
+   F002     2021-22                 70.0  (37.8, 75.6]      59.9
+   F002     2022-23                 98.0 (75.6, 113.4]      93.5
+   F002     2023-24                 91.0 (75.6, 113.4]      93.5
+
+------------------------------------------------------------------------
+7. REDUNDANCY: PEARSON r AND CHI-SQUARE
+------------------------------------------------------------------------
+                          installed_capacity_cr  output_cr  employees  govt_orders_cr  local_value_addition_pct  import_content_pct  rnd_spend_pct  \
+installed_capacity_cr                      1.00       0.98       0.96            0.95                      0.52               -0.53           0.05   
+output_cr                                  0.98       1.00       0.98            0.96                      0.53               -0.53           0.06   
+employees                                  0.96       0.98       1.00            0.94                      0.51               -0.52           0.05   
+govt_orders_cr                             0.95       0.96       0.94            1.00                      0.48               -0.49           0.05   
+local_value_addition_pct                   0.52       0.53       0.51            0.48                      1.00               -0.99           0.12   
+import_content_pct                        -0.53      -0.53      -0.52           -0.49                     -0.99                1.00          -0.11   
+rnd_spend_pct                              0.05       0.06       0.05            0.05                      0.12               -0.11           1.00   
+delivery_delay_days                        0.01      -0.00      -0.01            0.01                     -0.11                0.11          -0.07   
+
+                          delivery_delay_days  
+installed_capacity_cr                    0.01  
+output_cr                               -0.00  
+employees                               -0.01  
+govt_orders_cr                           0.01  
+local_value_addition_pct                -0.11  
+import_content_pct                       0.11  
+rnd_spend_pct                           -0.07  
+delivery_delay_days                      1.00  
+Pairs with |r| > 0.9: [('installed_capacity_cr', 'output_cr', 0.977), ('installed_capacity_cr', 'employees', 0.965), ('installed_capacity_cr', 'govt_orders_cr', 0.951), ('output_cr', 'employees', 0.982), ('output_cr', 'govt_orders_cr', 0.964), ('employees', 'govt_orders_cr', 0.945), ('local_value_addition_pct', 'import_content_pct', -0.988)]
+mli_enrolled    0   1
+ownership            
+DPSU            7   9
+Private large  10  16
+MSME           62  21
+Start-up / JV  28   7
+Chi-square (ownership x enrolled) = 18.35, dof = 3, p = 0.000372, smallest expected = 5.3
+
+------------------------------------------------------------------------
+8. LEAKAGE-FREE PIPELINE: will a firm qualify for the incentive this year?
+------------------------------------------------------------------------
+Train FY 2023-24 and 2024-25: 320 rows; test FY 2025-26: 160 rows
+Logistic pipeline: accuracy = 0.863, F1 = 0.771
+Majority-class baseline: accuracy = 0.688
+              precision    recall  f1-score   support
+
+not eligible       0.89      0.92      0.90       110
+    eligible       0.80      0.74      0.77        50
+
+    accuracy                           0.86       160
+   macro avg       0.85      0.83      0.84       160
+weighted avg       0.86      0.86      0.86       160
+
+
+------------------------------------------------------------------------
+9. PCA ON FY 2025-26 FIRM PROFILES
+------------------------------------------------------------------------
+Cumulative explained variance: [0.361 0.522 0.68  0.804 0.908 0.977 1.   ]
+Components for 90%: 5
+PC1 loadings: {'utilisation': 0.24, 'local_value_addition_pct': 0.5, 'rnd_spend_pct': 0.21, 'delivery_delay_days': -0.25, 'govt_orders_cr': 0.56, 'exports_cr': 0.53, 'major_findings': 0.0}
+
+------------------------------------------------------------------------
+10. k-MEANS FIRM SEGMENTS
+------------------------------------------------------------------------
+k=2: silhouette = 0.284
+k=3: silhouette = 0.237
+k=4: silhouette = 0.213
+k=5: silhouette = 0.186
+         firms  enrolled_share  utilisation    lva   rnd  delay  output_cr
+segment                                                                   
+0           28            0.14         0.72  51.74  1.72  99.00      17.73
+1           97            0.26         0.71  50.63  2.26  89.99      21.57
+2           35            0.69         0.78  72.55  2.61  78.76     313.31
+
+------------------------------------------------------------------------
+11. PARAMETRIC REGRESSION AND STRATIFIED SAMPLING
+------------------------------------------------------------------------
+log(output) = -0.397 + 1.014 x log(capacity)  (r = 0.985); 160 firms summarised by 2 numbers
+Stratified 25% sample of firms by ownership: {'MSME': 21, 'Start-up / JV': 9, 'Private large': 6, 'DPSU': 4}
+
+------------------------------------------------------------------------
+12. NORMALISATION AND DISCRETISATION
+------------------------------------------------------------------------
+Min-max output range: 0.0 1.0
+Z-score output: mean = 0.00, sd = 1.00, max = 7.85
+Decimal scaling (/10^4): max = 0.1912
+Equal-frequency LVA levels: {'Low': 51, 'Medium': 51, 'High': 50}
+Supervised cut points on LVA learned from the incentive tier: [49.8, 65.0]
+
+------------------------------------------------------------------------
+13. OLAP CUBE (cluster > state > firm, fiscal year, product line)
+------------------------------------------------------------------------
+ROLL-UP firm -> cluster, output Rs crore:
+ fiscal_year          2021-22  2022-23  2023-24  2024-25  2025-26
+cluster                                                         
+Other states         10140.0  10484.0  11200.0  12115.0  12993.0
+TN Defence Corridor   1597.0   1625.0   1715.0   1859.0   1948.0
+UP Defence Corridor   2843.0   2938.0   3162.0   3356.0   3519.0
+
+DRILL-DOWN UP Defence Corridor, FY 2025-26, by product line:
+                        output_cr  incentive_paid_cr
+product_line                                       
+Barrels & components      1025.3               12.0
+Pistols & revolvers        694.3                2.3
+Rifles & carbines          370.8                4.6
+Shotguns                  1180.4                2.6
+Small-arms ammunition      248.6                0.5
+
+SLICE FY 2025-26: output = Rs 18,460 crore, incentive = Rs 152.2 crore
+DICE MSME + start-ups in the scheme: 28 firms, incentive = Rs 12.4 crore
+
+PIVOT ownership x year, output Rs crore:
+ fiscal_year    2021-22  2022-23  2023-24  2024-25  2025-26
+ownership                                                 
+DPSU            7407.0   7653.0   8072.0   8776.0   9421.0
+Private large   4926.0   5063.0   5560.0   5977.0   6322.0
+MSME            1338.0   1385.0   1458.0   1536.0   1619.0
+Start-up / JV    909.0    946.0    988.0   1041.0   1098.0
+
+------------------------------------------------------------------------
+14. HYPOTHESIS TESTS: did output grow faster in the scheme?
+------------------------------------------------------------------------
+Before the scheme: growth 4.2% (joined later) vs 3.3% (never joined), Welch p = 0.258
+Yearly output growth after the scheme, by FY 2025-26 tier: {'Not eligible': 3.9, 'Tier-1 (4%)': 9.8, 'Tier-2 (6%)': 11.3} | firms: {'Not eligible': 110, 'Tier-1 (4%)': 17, 'Tier-2 (6%)': 33}
+One-way ANOVA: F = 107.85, p = 3.36e-30 -> reject H0 at alpha = 0.05
+Scheme cost: Rs 285.5 crore paid for Rs 2,724 crore of extra yearly output by FY 2025-26 (Rs 0.105 per rupee)
+
+------------------------------------------------------------------------
+15. REAL CONTEXT: defence exports and capital outlay (PIB, RBI)
+------------------------------------------------------------------------
+fiscal_year  defence_capital_outlay_cr  defence_revenue_cr  exports_dpsu_cr  exports_total_cr  exports_private_cr
+    2016-17                    86371.0            165410.0              NaN            1521.0                 NaN
+    2017-18                    90445.0            186127.0              NaN            4682.0                 NaN
+    2018-19                    95231.0            195572.0              NaN           10745.0                 NaN
+    2019-20                   111092.0            207572.0              NaN            9115.0                 NaN
+    2020-21                   134305.0            205789.0              NaN            8434.0                 NaN
+    2021-22                   137987.0            228559.0              NaN           12814.0                 NaN
+    2022-23                   142940.0            256183.0              NaN           15920.0                 NaN
+    2023-24                   154256.0            290443.0           5874.0           21083.0             15209.0
+    2024-25                   159768.0            290965.0           8389.0           23622.0             15233.0
+    2025-26                   218085.0            349770.0          21071.0           38424.0             17353.0
+    2026-27                   229106.0            365479.0              NaN               NaN                 NaN
+Private share of defence exports: {'2023-24': 72.1, '2024-25': 64.5, '2025-26': 45.2}
+
+------------------------------------------------------------------------
+16. CHARTS
+------------------------------------------------------------------------
+Saved charts to outputs/

@@ -1,0 +1,2718 @@
+[
+  {
+    "firm_id": "F001",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "register not updated",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F003",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay",
+        "no deviation"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F004",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F004",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F004",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F005",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "register not updated",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F005",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F006",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F006",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F006",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F007",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F007",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F007",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F008",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F009",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F009",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F009",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F010",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F010",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F011",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F012",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F012",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F013",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F013",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F013",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F016",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F017",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay",
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F017",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F017",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F018",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F018",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F019",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F019",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F019",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F020",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F020",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F021",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "register not updated",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F024",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F025",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F026",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F027",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F027",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F027",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F029",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F029",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F029",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "no deviation",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F030",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F030",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F030",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F032",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "register not updated",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F032",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F033",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F034",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F034",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F038",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F038",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F038",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation",
+        "serial marking gap"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F039",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "storage lapse",
+        "test-firing record missing"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F039",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F042",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F042",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F042",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F043",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F044",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F044",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F044",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F045",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F045",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F046",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F047",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F049",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F050",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F050",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay",
+        "register not updated"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F050",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F051",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F052",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F053",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F053",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "storage lapse",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F053",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F054",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "storage lapse",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F054",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F054",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F055",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F055",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F055",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F056",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F056",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F056",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F057",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F058",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F059",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "export licence delay",
+        "no deviation"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F060",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F060",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F060",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F061",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F063",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F064",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "storage lapse",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F064",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F064",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "no deviation",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F066",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay",
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F066",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F067",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F068",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F069",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F069",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F071",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F072",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F073",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F073",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F076",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F077",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F077",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F077",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "register not updated",
+        "test-firing record missing"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F078",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F079",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F079",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F079",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F081",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F082",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F082",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F083",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F083",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F083",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F084",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F085",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F085",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F085",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F087",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F087",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F088",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap",
+        "test-firing record missing"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F088",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F089",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F090",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F092",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F092",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay",
+        "serial marking gap"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F094",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F096",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F096",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F096",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F097",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F097",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "serial marking gap"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F098",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F098",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F099",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F100",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F100",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F101",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay",
+        "no deviation"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F102",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap",
+        "test-firing record missing"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F102",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F102",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F103",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F103",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F104",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F106",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F106",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F106",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F107",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F107",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "register not updated",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F108",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F108",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "export licence delay",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F108",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F110",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F110",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "storage lapse",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F110",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "no deviation",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F111",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F111",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F112",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F112",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F113",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "no deviation",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F113",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "export licence delay",
+        "register not updated"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F114",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "register not updated",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F115",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F115",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F115",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F116",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F117",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F117",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F117",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F118",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F118",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "no deviation",
+        "test-firing record missing"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F120",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F120",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F120",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F122",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "serial marking gap",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F122",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F124",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "register not updated",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F124",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing",
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F127",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "register not updated",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F127",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F128",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F128",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F128",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F131",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F132",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F133",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F133",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F133",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F135",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F135",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F138",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F138",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F139",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F139",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "export licence delay",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F139",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F141",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "MHA licensing",
+      "findings": [
+        "register not updated",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F141",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F142",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F143",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F143",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "register not updated",
+        "export licence delay"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F145",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F145",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "State police",
+      "findings": [
+        "export licence delay",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F145",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F146",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F146",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F147",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F147",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation",
+        "export licence delay"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F149",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "no deviation"
+      ],
+      "severity": "none"
+    }
+  },
+  {
+    "firm_id": "F149",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "MHA licensing",
+      "findings": [
+        "export licence delay",
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F150",
+    "inspection": {
+      "fiscal_year": "2025-26",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing",
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F152",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing",
+        "no deviation"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F152",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F152",
+    "inspection": {
+      "fiscal_year": "2021-22",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F153",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "no deviation",
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F153",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F153",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F154",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F154",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "serial marking gap",
+        "no deviation"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F156",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F156",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "storage lapse",
+        "export licence delay"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F156",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "State police",
+      "findings": [
+        "register not updated"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F157",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "test-firing record missing"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F157",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "State police",
+      "findings": [
+        "test-firing record missing",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F157",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "storage lapse"
+      ],
+      "severity": "minor"
+    }
+  },
+  {
+    "firm_id": "F159",
+    "inspection": {
+      "fiscal_year": "2023-24",
+      "authority": "MHA licensing",
+      "findings": [
+        "test-firing record missing",
+        "serial marking gap"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F159",
+    "inspection": {
+      "fiscal_year": "2024-25",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation",
+        "storage lapse"
+      ],
+      "severity": "major"
+    }
+  },
+  {
+    "firm_id": "F160",
+    "inspection": {
+      "fiscal_year": "2022-23",
+      "authority": "DGQA quality audit",
+      "findings": [
+        "no deviation",
+        "serial marking gap"
+      ],
+      "severity": "minor"
+    }
+  }
+]
